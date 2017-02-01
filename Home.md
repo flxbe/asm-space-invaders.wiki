@@ -12,17 +12,17 @@ interested in understanding what is going on "under the hood".
 
 ## Table Of Contents
 
-* [Prerequisites](#Prerequisites)
-* [Coding Style](#Codingstyle)
-* [Bootloader](#Bootloader)
-* [Space Invaders](#Bootloader)
-  * [Program States](#programstates)
-  * [Utility Files](#utilityfiles)
-  * [Game](#game)
+* [Prerequisites](#prerequisites)
+* [Coding Style](#coding-style)
+* [Bootloader](#bootloader)
+* [Space Invaders](#space-invaders)
+  * [Program States](#program-states)
+  * [Utility Files](#utility-files)
+  * [Game](#game-1)
   * [Invaders](#invaders)
   * [Player](#player)
   * [Bullets](#bullets)
-* [Resources](#Resources)
+* [Resources](#resources)
 
 ## Prerequisites
 

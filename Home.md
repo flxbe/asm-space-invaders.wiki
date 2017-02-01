@@ -1,6 +1,6 @@
 ## ASM Space Invaders
 
-In this Wiki I will highlight the actual project structure of the bootloader and the game. There will also
+In this Wiki I will highlight the project structure of the bootloader and the game. There will also
 be a list of all the resources I used to get started.
 
 ##### Some General Notes

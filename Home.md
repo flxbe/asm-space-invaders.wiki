@@ -320,7 +320,7 @@ The list of bullets starts at the very end of the binary:
 ```
 
 The pointer `bullet_list_end` points to the first byte _after_ the list. The list itself starts at the last byte
-of the binary and than grows into uninitialized RAM. This implementation is still from the time where I tried to
+of the binary and then grows into uninitialized RAM. This implementation is still from the time where I tried to
 put everything into the bootloader.
 
 ## Resources
@@ -331,6 +331,7 @@ put everything into the bootloader.
 
 ###### NASM
 * [NASM](http://www.nasm.us/)
+* [NASM pre-processor](http://www.nasm.us/doc/nasmdoc4.html)
 
 ###### Miscellaneous
 * [ASM Snake](https://gitlab.com/pmikkelsen/asm_snake)

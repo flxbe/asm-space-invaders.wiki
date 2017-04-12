@@ -231,7 +231,7 @@ of the previous game.
 ###### Game
 
 This state needs to reset the game at the start and implement a nonblocking loop in order to move and render the game.
-The general structur looks like this:
+The general structure looks like this:
 
 ```asm
 game:
@@ -320,7 +320,7 @@ The list of bullets starts at the very end of the binary:
 ```
 
 The pointer `bullet_list_end` points to the first byte _after_ the list. The list itself starts at the last byte
-of the binary and then grows into uninitialized RAM. This implementation is still from the time where I tried to
+of the binary and then grows into uninitialized RAM. This implementation is still from the time when I tried to
 put everything into the bootloader.
 
 ## Resources

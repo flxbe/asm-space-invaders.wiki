@@ -59,7 +59,7 @@ Very early on I ran into serious problems, though. The set of registers is very 
 data within nested function calls. As it turns out there already exist 
 [calling conventions](https://en.wikipedia.org/wiki/X86_calling_conventions) to avoid exactly this problem. Sadly, I
 did only learn about those afterwards and ended up with my own hacky solution. But at least for this small scale project it worked
-pretty decent.
+pretty well.
 
 ###### Arguments And Return Value
 For this I stayed consistent with the interrupts by passing arguments and the return value in registers. 

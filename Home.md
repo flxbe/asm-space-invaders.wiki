@@ -41,7 +41,7 @@ Here is a short list of concepts and instructions necessary for this project:
 * General instructions: `mov`, `cmp`, `int`, `call`, `ret`, `jmp` as well as conditional jumps
 * Arithmetic instructions: `inc`, `dec`, `add`, `sub`, `sar`
 
-That is basically it. The `int` instruction is by far the most complex in this list. It let's you call existing BIOS funtionality in order to
+That is basically it. The `int` instruction is by far the most complex in this list. It let's you call existing BIOS functionality in order to
 access the display, the drives and IO devices. [Here](http://wiki.osdev.org/Interrupts) you can read more about interrupts
 in general.
 

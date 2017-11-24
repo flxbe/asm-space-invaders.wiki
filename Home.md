@@ -69,8 +69,8 @@ I tried to follow some general conventions:
 * `DX` for positions
 * `AX` for return values
 
-###### Preserving Registers Among functions
-To not accidently invalidate registers I use the stack to preserve all registers I will modify within a function.
+###### Preserving Registers Among Function Calls
+To not accidentally invalidate registers I use the stack to preserve all registers I will modify within a function.
 You will find patterns like this throughout the project:
 
 ```asm

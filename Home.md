@@ -30,7 +30,7 @@ The project is written in x86 Assembly and can be build using the [NASM](http://
 I will not go into detail about how exactly assembly works.
 Check out these sources if you want to get an introduction to assembly:
 
-* [PCASM](http://pacman128.github.io/static/pcasm-book.pdf) - An awesome book about x86 Assembly that will give you a real good overview
+* [PCASM](http://pacman128.github.io/static/pcasm-book.pdf) - An awesome book about x86 Assembly that will give you a really good overview
 * [Assembly Programming Tutorial](https://www.tutorialspoint.com/assembly_programming/) from tutorialspoint.com
 
 The set of instructions I used is very small. 
